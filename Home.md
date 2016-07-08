@@ -12,7 +12,7 @@
 
   - [主页](https://github.com/THM-TheoreM/Github/wiki/%E4%B8%BB%E9%A1%B5)
 
-  - 仓库
+  - [仓库](https://github.com/THM-TheoreM/Github/wiki/%E4%BB%93%E5%BA%93)
 
   - gitpage
 
