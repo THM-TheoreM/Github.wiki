@@ -14,6 +14,6 @@
 
   - [仓库](https://github.com/THM-TheoreM/Github/wiki/%E4%BB%93%E5%BA%93)
 
-  - gitpage
+  - [gitpage](https://github.com/THM-TheoreM/Github/wiki/gitpage)
 
-  - 文件
+  - [文件](https://github.com/THM-TheoreM/Github/wiki/%E6%96%87%E4%BB%B6)
