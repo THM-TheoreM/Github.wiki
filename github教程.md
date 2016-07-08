@@ -6,7 +6,7 @@
 
 - [怎么使用github](https://www.zhihu.com/question/20070065)
 
-- [如何高效利用github]http://www.yangzhiping.com/tech/github.html
+- [如何高效利用github](http://www.yangzhiping.com/tech/github.html)
 
 - [github教程](https://github.com/tiimgreen/github-cheat-sheet)
 
