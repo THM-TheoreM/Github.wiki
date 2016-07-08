@@ -1,19 +1,16 @@
+- [svn](https://github.com/THM-TheoreM/Github/wiki/svn)
 
-- svn
+- [git](https://github.com/THM-TheoreM/Github/wiki/git)
 
-- git
+- [github](https://github.com/THM-TheoreM/Github/wiki/github)
 
-- github
+  - [github教程](https://github.com/THM-TheoreM/Github/wiki/github%E6%95%99%E7%A8%8B)
 
-  - svn git github
+  - [github相关](https://github.com/THM-TheoreM/Github/wiki/github%E7%9B%B8%E5%85%B3)
 
-  - github教程
+  - [浏览](https://github.com/THM-TheoreM/Github/wiki/%E6%B5%8F%E8%A7%88)
 
-  - github相关
-
-  - 浏览
-
-  - 主页
+  - [主页](https://github.com/THM-TheoreM/Github/wiki/%E4%B8%BB%E9%A1%B5)
 
   - 仓库
 
