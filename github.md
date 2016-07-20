@@ -1,1 +1,1 @@
-github起初是用git做的版本控制项目托管平台，而且有自己的git客户端。现在，github不仅支持git， 也支持svn。
+github起初是用git做的版本控制项目托管平台，而且有自己的git客户端。现在，github不仅支持git， 也支持svn
