@@ -1,4 +1,4 @@
-svn全称subversion，是一种集中式版本控制系统。tortoisesvn是svn的一个免费开源客户端。
+svn全称subversion，是一种集中式版本控制系统。tortoisesvn是svn的一个免费开源客户端
 
 - [官网](https://tortoisesvn.net) 
 
